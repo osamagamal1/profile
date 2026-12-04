@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penetration Tester Portfolio &amp; Writeups</title>
+  <meta
+    name="description"
+    content="Offensive Security Portfolio, Penetration Testing Capabilities, Certifications, and Vulnerability Research Writeups."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Orbitron:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-top" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-mid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-bottom" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path
+              d="M18 3L5 8.5V17.2C5 25.1 10.55 31.95 18 34C25.45 31.95 31 25.1 31 17.2V8.5L18 3Z"
+              stroke="url(#brandGrad)"
+              stroke-width="2"
+              fill="rgba(139, 92, 246, 0.14)"
+            />
+            <path
+              d="M13.5 17.5C13.5 14.9 15.5 13 18 13C20.5 13 22.5 14.9 22.5 17.5C22.5 20.8 20.2 22.5 18 24.5M18 16.5V20.5M11.5 17.5C11.5 13.8 14.4 11 18 11C21.6 11 24.5 13.8 24.5 17.5"
+              stroke="#E9D5FF"
+              stroke-width="1.6"
+              stroke-linecap="round"
+            />
+            <defs>
+              <linearGradient id="brandGrad" x1="5" y1="3" x2="31" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#C084FC" />
+                <stop offset="1" stop-color="#6D28D9" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong id="brand-logo-text">CYBER</strong>
+          <small id="brand-logo-subtext">OFFENSIVE SECURITY</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About &amp; Info</a>
+        <a href="#writeups" class="nav-link">Writeups</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="nav-search-btn"
+          title="Search writeups (Ctrl+K)"
+          aria-label="Search writeups"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          id="open-studio-btn"
+          title="Customize Profile &amp; Add Writeup"
+          aria-label="Customize Profile and Add Writeup"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm" id="nav-cta-btn">Contact Me</a>
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About &amp; Info</a>
+      <a href="#writeups" class="mobile-nav-link">Writeups</a>
+      <a href="#certifications" class="mobile-nav-link">Certifications</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill" id="hero-availability">
+            <span class="pulse-dot"></span>
+            <span>Available for Pentests &amp; Bug Bounty</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span id="hero-title-top">Penetration Tester</span>
+            <span class="text-gradient" id="hero-title-highlight">&amp; Security Researcher</span>
+          </h1>
+
+          <p class="hero-bio" id="hero-bio"></p>
+
+          <div class="hero-cta-row">
+            <a href="#writeups" class="btn btn-primary" id="hero-primary-cta">Explore Writeups</a>
+            <a href="#about" class="btn btn-glass" id="hero-secondary-cta">About &amp; Skills</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-stage">
+            <div class="avatar-ring"></div>
+            <img
+              id="hero-avatar"
+              src="assets/hero-avatar.jpg"
+              alt="Penetration Tester Cyber Avatar"
+              class="hero-avatar-img"
+            />
+            <div class="floating-terminal" aria-label="Operator Identity">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <code><span class="prompt">$</span> whoami &rarr; <strong id="hero-handle">0xShadow</strong></code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4-Column Highlighted Metrics Bar -->
+      <div class="container">
+        <div class="stats-bar glass-panel" id="stats-bar" aria-label="Key Metrics"></div>
+      </div>
+    </section>
+
+    <!-- About & Capabilities Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header centered">
+          <h2 class="section-title">
+            <span id="about-heading-top">Offensive Security</span>
+            <span class="text-gradient" id="about-heading-highlight">Capabilities &amp; Info</span>
+          </h2>
+          <p class="section-subtitle" id="about-subtitle"></p>
+
+          <!-- 3 Contact / Info Pills -->
+          <div class="info-pills" id="info-pills"></div>
+        </div>
+
+        <!-- Core Domains -->
+        <div class="cards-grid-3" id="capabilities-grid"></div>
+
+        <!-- Methodology + Arsenal -->
+        <div class="methodology-arsenal-grid">
+          <div class="glass-panel panel-pad">
+            <div class="panel-heading">
+              <span class="eyebrow">Engagement Workflow</span>
+              <h3>Testing Methodology</h3>
+            </div>
+            <div class="methodology-list" id="methodology-list"></div>
+          </div>
+
+          <div class="glass-panel panel-pad">
+            <div class="panel-heading">
+              <span class="eyebrow">Toolset &amp; Stack</span>
+              <h3>Offensive Arsenal</h3>
+            </div>
+            <div class="arsenal-tags" id="arsenal-tags"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Writeups & Advisories Section -->
+    <section class="section" id="writeups">
+      <div class="container">
+        <div class="writeups-header">
+          <div>
+            <span class="eyebrow">Research &amp; Walkthroughs</span>
+            <h2 class="section-title">
+              See How I <span class="text-gradient">Did It</span>
+            </h2>
+            <p class="section-subtitle-left">
+              Technical vulnerability writeups, Active Directory attack chains, bug bounty advisories, and CTF machine walkthroughs.
+            </p>
+          </div>
+          <div class="writeups-header-actions">
+            <button type="button" class="btn btn-glass btn-sm" id="add-writeup-trigger">
+              + New Writeup
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="writeup-controls glass-panel">
+          <div class="filter-pills" id="category-filters" role="tablist" aria-label="Filter writeups by category"></div>
+
+          <div class="search-severity-row">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <input
+                type="search"
+                id="writeup-search"
+                placeholder="Search CVE, ADCS, OAuth2, SSRF, tool..."
+                aria-label="Search writeups"
+              />
+            </div>
+
+            <select id="severity-filter" class="select-input" aria-label="Filter by severity">
+              <option value="All">All Severities</option>
+              <option value="Critical">Critical</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+              <option value="Info">Info</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Writeups Grid -->
+        <div class="writeups-grid" id="writeups-grid"></div>
+        <div class="empty-state glass-panel" id="writeups-empty" hidden>
+          <p>No writeups matched your current filter or search query.</p>
+          <button type="button" class="btn btn-glass btn-sm" id="reset-filters-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Credentials</span>
+          <h2 class="section-title">
+            Verified <span class="text-gradient">Certifications</span>
+          </h2>
+          <p class="section-subtitle">
+            Hands-on, practical offensive security certifications validating real-world exploitation and reporting skillsets.
+          </p>
+        </div>
+
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card glass-panel">
+          <div class="contact-left">
+            <span class="eyebrow">Get In Touch</span>
+            <h2 class="section-title">
+              Ready to Secure Your <span class="text-gradient">Attack Surface?</span>
+            </h2>
+            <p class="contact-desc">
+              Available for web &amp; API penetration tests, internal Active Directory assessments, red team engagements, and vulnerability research collaboration.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:security@yourdomain.com" class="btn btn-primary" id="contact-email-btn">
+                Send Encrypted Email
+              </a>
+              <button type="button" class="btn btn-glass" id="copy-email-btn">
+                Copy Email Address
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="socials-heading">Platforms &amp; Profiles</div>
+            <div class="socials-list" id="socials-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        <span id="footer-brand">0xShadow</span> &bull; Penetration Tester Portfolio &amp; Writeups
+      </p>
+      <div class="footer-links">
+        <button type="button" class="text-btn" id="footer-studio-btn">Customize Data / Export JS</button>
+        <a href="#home">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Writeup Reader Modal -->
+  <div class="modal-backdrop" id="reader-modal" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-dialog reader-dialog glass-panel">
+      <div class="modal-header">
+        <div class="reader-meta-top" id="reader-meta-top"></div>
+        <button type="button" class="icon-btn modal-close" id="reader-close-btn" aria-label="Close writeup reader">
+          &times;
+        </button>
+      </div>
+
+      <div class="reader-body">
+        <h2 class="reader-title" id="reader-title"></h2>
+        <div class="reader-submeta" id="reader-submeta"></div>
+        <div class="reader-tags" id="reader-tags"></div>
+        <hr class="reader-divider" />
+        <article class="markdown-body" id="reader-content"></article>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-glass btn-sm" id="copy-writeup-link-btn">Copy Direct Link</button>
+        <button type="button" class="btn btn-primary btn-sm" id="reader-done-btn">Close Reader</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile & Writeup Studio Modal (Local Live Editor + Exporter) -->
+  <div class="modal-backdrop" id="studio-modal" hidden role="dialog" aria-modal="true" aria-labelledby="studio-title">
+    <div class="modal-dialog studio-dialog glass-panel">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Portfolio Studio</span>
+          <h2 id="studio-title" class="studio-heading">Edit Info &amp; Add Writeup</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="studio-close-btn" aria-label="Close studio">
+          &times;
+        </button>
+      </div>
+
+      <div class="studio-tabs" role="tablist">
+        <button type="button" class="studio-tab active" data-tab="profile-tab">My Info</button>
+        <button type="button" class="studio-tab" data-tab="writeup-tab">Add Writeup</button>
+        <button type="button" class="studio-tab" data-tab="export-tab">Save / Export</button>
+      </div>
+
+      <div class="studio-body">
+        <!-- Tab 1: Profile Info -->
+        <form id="studio-profile-form" class="studio-panel active" data-panel="profile-tab">
+          <div class="form-grid-2">
+            <label class="field">
+              <span>Handle / Alias</span>
+              <input type="text" id="input-handle" required />
+            </label>
+            <label class="field">
+              <span>Brand Text</span>
+              <input type="text" id="input-brand" required />
+            </label>
+            <label class="field">
+              <span>Hero Title (Line 1)</span>
+              <input type="text" id="input-title-top" required />
+            </label>
+            <label class="field">
+              <span>Hero Highlight (Line 2)</span>
+              <input type="text" id="input-title-highlight" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" id="input-email" required />
+            </label>
+            <label class="field">
+              <span>Location</span>
+              <input type="text" id="input-location" required />
+            </label>
+            <label class="field">
+              <span>Availability Badge</span>
+              <input type="text" id="input-availability" />
+            </label>
+            <label class="field">
+              <span>PGP Fingerprint</span>
+              <input type="text" id="input-pgp" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Bio / Summary</span>
+            <textarea id="input-bio" rows="3" required></textarea>
+          </label>
+          <div class="studio-actions">
+            <button type="submit" class="btn btn-primary btn-sm">Apply Info Live</button>
+            <button type="button" class="btn btn-glass btn-sm" id="reset-local-storage-btn">Reset to File Defaults</button>
+          </div>
+        </form>
+
+        <!-- Tab 2: Add Writeup -->
+        <form id="studio-writeup-form" class="studio-panel" data-panel="writeup-tab" hidden>
+          <div class="form-grid-2">
+            <label class="field">
+              <span>Writeup Title</span>
+              <input type="text" id="wu-title" placeholder="e.g., Bypassing WAF to Exploit Blind SQLi" required />
+            </label>
+            <label class="field">
+              <span>Target / Context</span>
+              <input type="text" id="wu-target" placeholder="e.g., Bug Bounty / HTB Machine" required />
+            </label>
+            <label class="field">
+              <span>Category</span>
+              <select id="wu-category">
+                <option value="Web App">Web App</option>
+                <option value="Active Directory">Active Directory</option>
+                <option value="CTF / HTB">CTF / HTB</option>
+                <option value="Cloud">Cloud</option>
+                <option value="Network">Network</option>
+                <option value="CVE">CVE</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Severity</span>
+              <select id="wu-severity">
+                <option value="Critical">Critical</option>
+                <option value="High" selected>High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+                <option value="Info">Info</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>CVSS Score (optional)</span>
+              <input type="text" id="wu-cvss" placeholder="e.g., 8.6" />
+            </label>
+            <label class="field">
+              <span>Tags (comma-separated)</span>
+              <input type="text" id="wu-tags" placeholder="SQLi, WAF Bypass, Python" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Short Summary</span>
+            <textarea id="wu-summary" rows="2" placeholder="1-2 sentence overview shown on the card..." required></textarea>
+          </label>
+          <label class="field">
+            <span>Markdown Content</span>
+            <textarea
+              id="wu-content"
+              rows="8"
+              placeholder="## Summary&#10;&#10;Describe methodology, PoC, and remediation..."
+              required
+            ></textarea>
+          </label>
+          <div class="studio-actions">
+            <button type="submit" class="btn btn-primary btn-sm">Publish Writeup Locally</button>
+          </div>
+        </form>
+
+        <!-- Tab 3: Save / Export -->
+        <div class="studio-panel" data-panel="export-tab" hidden>
+          <p class="export-note">
+            Changes made in this Studio are saved immediately in your browser's <code>localStorage</code>. To make them permanent across any browser or deploy to GitHub Pages, download <code>portfolio-data.js</code> and replace <code>data/portfolio-data.js</code>.
+          </p>
+          <div class="studio-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="download-data-js-btn">
+              Download data/portfolio-data.js
+            </button>
+            <button type="button" class="btn btn-glass btn-sm" id="copy-data-js-btn">
+              Copy JS to Clipboard
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/portfolio-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
